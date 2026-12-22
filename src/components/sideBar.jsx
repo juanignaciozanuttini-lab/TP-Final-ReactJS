@@ -1,5 +1,6 @@
-import React from "react";
-import Chatitem from "./ChatitemA.jsx";
+import React from "react"
+import Chatitem from "./ChatitemA.jsx"
+import "../styles/sideBar.css"
 
 export default function SideBar() {
   return (
@@ -15,5 +16,5 @@ export default function SideBar() {
         mensaje="Hola, Como estas?"        
         />
     </div>
-  )
+    )
 }
