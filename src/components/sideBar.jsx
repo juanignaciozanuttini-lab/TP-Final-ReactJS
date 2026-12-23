@@ -1,6 +1,7 @@
 import React from "react"
 import Chatitem from "./ChatitemA.jsx"
 import "../styles/sideBar.css"
+import Message from "./Message.jsx"
 
 export default function SideBar() {
   return (

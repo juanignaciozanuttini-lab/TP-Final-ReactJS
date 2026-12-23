@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import SideBar from './components/sideBar'
+import SideBar from './components/sideBar.jsx'
+import ChatWindow from './components/ChatWindow.jsx'
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
         <SideBar/>
       </aside>
       <main className="chat-principal">
+        <ChatWindow/>
       </main>
     </div>
   )
