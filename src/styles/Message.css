@@ -1,5 +1,6 @@
 .mensaje-window{
     background-color: rgb(111, 111, 111);
     border-radius: 8px;
-    padding: 2%;
+    padding: 1%;
+    display: inline-block;
 }
