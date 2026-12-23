@@ -7,13 +7,22 @@ export default function SideBar() {
     <div className="sidebar-contenido">
         <input type="text" className="buscar-chat" placeholder='Search'/>
         <br />
-        <br />
-        <button>+ Nuevo chat</button>
-        <h2>Chats</h2>
+        <button className="new-chat">+ Nuevo chat</button>
+        <h2 className="title-chats">Chats</h2>
         < Chatitem
-        avatar="j"
+        avatar="/avatar wsp REACTJS.avif"
         nombre="Juan"
         mensaje="Hola, Como estas?"        
+        />
+                < Chatitem
+        avatar="/avatar wsp REACTJS.avif"
+        nombre="Juan"
+        mensaje="Hola, Como estas?"        
+        />
+                < Chatitem
+        avatar="/avatar wsp REACTJS.avif"
+        nombre="Juan"
+        mensaje="Hola, Como estas?" 
         />
     </div>
     )

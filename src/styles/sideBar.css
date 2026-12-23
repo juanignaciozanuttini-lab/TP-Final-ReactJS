@@ -1,8 +1,35 @@
+.sidebar-contenido {
+    width: 300px;
+    height: 100vh;
+    background-color: white;
+    padding: 10px;
+}
 
+.buscar-chat {
+    width: 100%;
+    padding: 2%;
+    border: 2px solid #a4a1a1;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
 
+.new-chat {
+    color: white;
+    background-color: darkgrey;
+    border-radius: 8px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease;
+}
 
+.new-chat:hover {
+    background-color: black;
+}
 
-
-
-
-
+.title-chats {
+    font-size:30px;
+    color:rgb(76, 76, 76);
+    margin-bottom: 10px;
+}
