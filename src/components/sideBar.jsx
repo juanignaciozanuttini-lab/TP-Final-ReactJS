@@ -6,7 +6,6 @@ export default function SideBar() {
   return (
     <div className="sidebar-contenido">
         <input type="text" className="buscar-chat" placeholder='Search'/>
-        <br />
         <button className="new-chat">+ Nuevo chat</button>
         <h2 className="title-chats">Chats</h2>
         < Chatitem

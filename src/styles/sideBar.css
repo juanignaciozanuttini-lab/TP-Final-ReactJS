@@ -3,6 +3,10 @@
     height: 100vh;
     background-color: white;
     padding: 10px;
+    box-sizing: border-box;
+    border-right:1px solid #a4a1a1;
+    overflow-y:auto;
+    flex-shrink: 0;
 }
 
 .buscar-chat {
