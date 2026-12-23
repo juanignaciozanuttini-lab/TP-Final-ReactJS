@@ -16,12 +16,12 @@ export default function SideBar() {
         />
                 < Chatitem
         avatar="/avatar wsp REACTJS.avif"
-        nombre="Juan"
+        nombre="Maria"
         mensaje="Hola, Como estas?"        
         />
                 < Chatitem
         avatar="/avatar wsp REACTJS.avif"
-        nombre="Juan"
+        nombre="Matías"
         mensaje="Hola, Como estas?" 
         />
     </div>
