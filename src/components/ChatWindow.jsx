@@ -9,7 +9,8 @@ export default function ChatWindow(props) {
       <div className="chat-header">
         <h1 className="nombre-contacto">{props.contactoSeleccionado} </h1>
         </div>
-    <div>
+    <div
+    className="chat-mensajes">
       <Message
       mensajeWindow= "Hola, ¿Como estas?" />
     </div> 

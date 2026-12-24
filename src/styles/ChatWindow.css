@@ -21,3 +21,12 @@
     color:rgb(60, 60, 60) ;
     margin:0;
 }
+
+.chat-mensajes{
+    flex: 1;
+    min-height: 0;
+    overflow-y:auto;
+    display: flex;
+    flex-direction: column;
+
+}
