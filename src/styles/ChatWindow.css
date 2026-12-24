@@ -15,3 +15,9 @@
     border-bottom: 1px solid rgb(0, 0, 0);
     box-sizing: border-box;
 }
+
+.nombre-contacto{
+    font-size: 22px;
+    color:rgb(60, 60, 60) ;
+    margin:0;
+}
