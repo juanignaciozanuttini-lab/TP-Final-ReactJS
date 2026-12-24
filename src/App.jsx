@@ -17,7 +17,8 @@ function App() {
         <SideBar seleccionarContacto={seleccionarContacto}  />
       </aside>
       <main className="chat-principal">
-        <ChatWindow/>
+        <ChatWindow
+        contactoSeleccionado={contactoSeleccionado} />
       </main>
     </div>
   )

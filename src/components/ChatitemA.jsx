@@ -4,7 +4,7 @@ import "../styles/ChatItems.css"
 export default function Chatitem(props) {
   return (
     <div className="lista-de-chats"
-      onClick={() => props.selecionarContacto(props.nombre)}
+      onClick={() => props.seleccionarContacto(props.nombre)}
     >
       <img src={props.avatar} alt="" className="avatar" />
       <div className="info-contact">
