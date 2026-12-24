@@ -1,14 +1,15 @@
-import { useState } from 'react'
 import SideBar from './components/sideBar.jsx'
 import ChatWindow from './components/ChatWindow.jsx'
 import useContactoSeleccionado from "./Hooks/useContactoSeleccionado.jsx"
 
 function App() {
-    const [contactoSeleccionado, setContactoSeleccionado] = useState(null);
+  const {contactoSeleccionado, setContactoSeleccionado} =
+  useContactoSeleccionado();
 
-  const seleccionarContacto = (contacto) => {
-  setContactoSeleccionado(contacto);
-};
+  const seleccionarContacto =(contacto) => {
+    setContactoSeleccionado(contacto);
+  };
+
   return (
 
     <div className="app">
