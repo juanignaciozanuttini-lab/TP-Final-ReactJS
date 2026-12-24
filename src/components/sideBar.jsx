@@ -1,9 +1,9 @@
-import React from "react"
+ import React from "react"
 import Chatitem from "./ChatitemA.jsx"
 import "../styles/sideBar.css"
 import Message from "./Message.jsx"
 
-export default function SideBar() {
+export default function SideBar(props) {
   return (
     <div className="sidebar-contenido">
         <input type="text" className="buscar-chat" placeholder='Search'/>
