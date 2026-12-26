@@ -4,8 +4,15 @@ import "../styles/ChatWindow.css"
 import ChatItem from "./ChatitemA.jsx"
 
 export default function ChatWindow(props) {
-  return (      
-    <div>     
+  return (  
+    <div> 
+      {!props.contactoSeleccionado ?(
+        <div class="sin-chat">
+          <h2>No hay ningún chat seleccionado</h2>
+          <p>Selecciona un contacto o crea uno nuevo</p>
+        </div>
+      ) : (
+          <>
       <div className="chat-header">
         <h1 className="nombre-contacto">{props.contactoSeleccionado} </h1>
         </div>
@@ -14,6 +21,7 @@ export default function ChatWindow(props) {
       <Message
       mensajeWindow= "Hola, ¿Como estas?" />
     </div> 
+  </>)}
   </div>
   )
 }
