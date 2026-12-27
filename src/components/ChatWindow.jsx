@@ -4,6 +4,12 @@ import Message from "./Message"
 import "../styles/ChatWindow.css"
 
 export default function ChatWindow(props) {
+  const [mensakes, setMensajes] = useState([
+    { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria"},
+    { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "juan"},
+    { id: 3, texto: "Todo bien por acá", emisor: "Martias"}
+
+  ])
   return (
     <div className="chat-window-contenido">
       {!props.contactoSeleccionado ? (
@@ -18,8 +24,12 @@ export default function ChatWindow(props) {
           </div>
           <div
             className="chat-mensajes">
-            <Message
-              mensajeWindow="Hola, ¿Como estas?" />
+              {setMensajes.map((mensaje => 
+                <Message 
+                key={mensaje.id}
+                mensajeWIndow={mensaje.texto}
+                emisor={mensaje.emisor} />
+              ))}
           </div>
         </>)}
     </div>
