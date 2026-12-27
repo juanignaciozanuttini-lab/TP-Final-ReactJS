@@ -1,4 +1,5 @@
 import React from 'react'
+import { useState } from 'react'
 import Message from "./Message"
 import "../styles/ChatWindow.css"
 
