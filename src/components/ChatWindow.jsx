@@ -4,7 +4,7 @@ import "../styles/ChatWindow.css"
 
 export default function ChatWindow(props) {
   return (
-    <div>
+    <div className="chat-window-contenido">
       {!props.contactoSeleccionado ? (
         <div className="sin-chat">
           <h2 className="titulo-sin-chat">No hay ningún chat seleccionado</h2>

@@ -1,10 +1,20 @@
+.chat-window-contenido{
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction:column;
+}
+
 .app{
     display: flex;
 }
 .chat-principal{
+    display: flex;
+    flex-direction: column;
     flex:1;
     min-width: 0;
     height: 100vh;
+    
 }
 .chat-header{
     height:70px;
@@ -28,5 +38,27 @@
     overflow-y:auto;
     display: flex;
     flex-direction: column;
+}
 
+.sin-chat{
+    box-sizing: border-box;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding:20px;
+    color: rgb(76, 76, 76);
+}
+.titulo-sin-chat{
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.descripcion-sin-chat{
+    font-size: 16px;
+    margin: 0;
+    text-align: center;
 }
