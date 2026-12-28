@@ -3,12 +3,11 @@ import { useState } from 'react'
 import Message from "./Message"
 import "../styles/ChatWindow.css"
 
-export default function ChatWindow(props)
-{     
+export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
 
   function enviarMensaje() {
-    if(nuevoMensaje.trim() === "") return;
+    if (nuevoMensaje.trim() === "") return;
 
     const mensaje = {
       id: Date.now(),
@@ -16,13 +15,13 @@ export default function ChatWindow(props)
       emisor: "Juan"
     };
 
-    setMensajes ([...mensajes, mensaje]);
+    setMensajes([...mensajes, mensaje]);
     setNuevoMensaje("");
   }
   const [mensajes, setMensajes] = useState([
-    { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria"},
-    { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "Juan"},
-    { id: 3, texto: "Todo bien por acá", emisor: "Martias"}
+    { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria" },
+    { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "Juan" },
+    { id: 3, texto: "Todo bien por acá", emisor: "Martias" }
 
   ])
   return (
@@ -39,24 +38,30 @@ export default function ChatWindow(props)
           </div>
           <div
             className="chat-mensajes">
-              {mensajes.map((mensaje => 
-                <Message 
+            {mensajes.map((mensaje =>
+              <Message
                 key={mensaje.id}
                 mensajeWindow={mensaje.texto}
                 emisor={mensaje.emisor} />
-              ))}
+            ))}
           </div>
           <div className="chat-input-contenedor">
             <input type="text"
-             className="chat-input"
-             placeholder='Escribi un mensaje...'
-             value={nuevoMensaje}
-             onChange={(e) => setNuevoMensaje(e.target.value)}
-             onKeyDown={(e) => {
-              if(e.key === "Enter") {
-                enviarMensaje();
-              }
-             }} />
+              className="chat-input"
+              placeholder='Escribi un mensaje...'
+              value={nuevoMensaje}
+              onChange={(e) => setNuevoMensaje(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  enviarMensaje();
+                }
+              }} />
+
+              <button
+              className="chat-boton-enviar"
+              onClick={enviarMensaje} >
+                Enviar
+              </button>
           </div>
         </>)}
     </div>
