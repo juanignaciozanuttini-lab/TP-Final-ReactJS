@@ -10,6 +10,14 @@ export default function ChatWindow(props)
   function enviarMensaje() {
     if(nuevoMensaje.trim() === "") return;
 
+    const mensaje = {
+      id: Date.now(),
+      texto: nuevoMensaje,
+      emisor: "Juan"
+    };
+
+    setMensajes ([...mensajes, mensaje]);
+    setNuevoMensaje("");
   }
   const [mensajes, setMensajes] = useState([
     { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria"},
