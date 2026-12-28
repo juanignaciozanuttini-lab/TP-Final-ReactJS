@@ -3,7 +3,14 @@ import { useState } from 'react'
 import Message from "./Message"
 import "../styles/ChatWindow.css"
 
-export default function ChatWindow(props) {
+export default function ChatWindow(props)
+{     
+  const [nuevoMensaje, setNuevoMensaje] = useState("");
+
+  function enviarMensaje() {
+    if(nuevoMensaje.trim() === "") return;
+
+  }
   const [mensajes, setMensajes] = useState([
     { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria"},
     { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "Juan"},
