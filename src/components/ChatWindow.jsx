@@ -4,9 +4,9 @@ import Message from "./Message"
 import "../styles/ChatWindow.css"
 
 export default function ChatWindow(props) {
-  const [mensakes, setMensajes] = useState([
+  const [mensajes, setMensajes] = useState([
     { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria"},
-    { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "juan"},
+    { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "Juan"},
     { id: 3, texto: "Todo bien por acá", emisor: "Martias"}
 
   ])
@@ -24,10 +24,10 @@ export default function ChatWindow(props) {
           </div>
           <div
             className="chat-mensajes">
-              {setMensajes.map((mensaje => 
+              {mensajes.map((mensaje => 
                 <Message 
                 key={mensaje.id}
-                mensajeWIndow={mensaje.texto}
+                mensajeWindow={mensaje.texto}
                 emisor={mensaje.emisor} />
               ))}
           </div>

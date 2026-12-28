@@ -1,3 +1,16 @@
+.mensaje-contenedor{
+    display: flex;
+    width:100%;
+    box-sizing: border-box;
+    padding: 0 10px;
+}
+.mensaje-enviado{
+    justify-content: flex-end;
+}
+.mensaje-recibido{
+    justify-content: flex-start;
+}
+
 .mensaje-window{
     background-color: rgb(111, 111, 111);
     border-radius: 10px;
@@ -6,4 +19,10 @@
     max-width: 70%;
     overflow-wrap:break-word ;
     margin: 10px;
+    overflow-wrap: break-word;
+    color: white;
+}
+.mensaje-enviado .mensaje-window{
+    background-color:rgb(190,230,200);
+    color: rgb(40,40,40);
 }
