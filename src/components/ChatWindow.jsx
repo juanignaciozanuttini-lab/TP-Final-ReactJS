@@ -46,6 +46,18 @@ export default function ChatWindow(props)
                 emisor={mensaje.emisor} />
               ))}
           </div>
+          <div className="chat-input-contenedor">
+            <input type="text"
+             className="chat-input"
+             placeholder='Escribi un mensaje...'
+             value={nuevoMensaje}
+             onChange={(e) => setNuevoMensaje(e.target.value)}
+             onKeyDown={(e) => {
+              if(e.key === "Enter") {
+                enviarMensaje();
+              }
+             }} />
+          </div>
         </>)}
     </div>
   )
