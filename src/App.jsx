@@ -18,7 +18,8 @@ function App() {
 
     <div className="app">
       <aside className="sidebar">
-        <SideBar seleccionarContacto={seleccionarContacto} 
+        <SideBar seleccionarContacto={seleccionarContacto}
+        conversaciones={} 
         />
       </aside>
       <main className="chat-principal">
