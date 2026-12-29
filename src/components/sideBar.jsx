@@ -19,14 +19,14 @@ export default function SideBar(props) {
                 seleccionarContacto={props.seleccionarContacto} />
 
                 <Chatitem 
-                id="Matias"
+                id="matias"
                 avatar="avatar wsp REACTJS.avif"
                 nombre="Juan"
                 mensaje="Todo bien?"
                 seleccionarContacto={props.seleccionarContacto} />
 
                 <Chatitem 
-                id="Maria"
+                id="maria"
                 avatar="avatar wsp REACTJS.avif"
                 nombre="Juan"
                 mensaje="Holaa, que talll"
