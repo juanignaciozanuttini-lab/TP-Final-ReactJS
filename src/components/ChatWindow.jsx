@@ -22,7 +22,7 @@ export default function ChatWindow(props) {
     props.setConversaciones({
       ...props.conversaciones,
       [idContacto]: [
-        ...(conversaciones[idContacto] || []),
+        ...(props.conversaciones[idContacto] || []),
         mensaje
       ]
     });
@@ -42,7 +42,7 @@ export default function ChatWindow(props) {
           </div>
           <div
             className="chat-mensajes">
-            {(conversaciones[props.contactoSeleccionado.id] || []).map((mensaje) =>
+            {(props.conversaciones[props.contactoSeleccionado.id] || []).map((mensaje) =>
               <Message
                 key={mensaje.id}
                 mensajeWindow={mensaje.texto}
