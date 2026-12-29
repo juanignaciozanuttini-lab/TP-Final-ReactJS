@@ -50,7 +50,7 @@ export default function ChatWindow(props) {
       ) : (
         <>
           <div className="chat-header">
-            <h1 className="nombre-contacto">{props.contactoSeleccionado} </h1>
+            <h1 className="nombre-contacto">{props.contactoSeleccionado.nombre} </h1>
           </div>
           <div
             className="chat-mensajes">
