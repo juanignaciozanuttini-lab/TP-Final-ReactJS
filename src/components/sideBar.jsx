@@ -15,7 +15,7 @@ export default function SideBar(props) {
                 id="juan"
                 avatar="avatar wsp REACTJS.avif"
                 nombre="Juan"
-                mensaje="Hola, Como estas?"
+                mensaje={props.conversaciones.juan.at(-1)?.texto || "No hay mensajes"}
                 seleccionarContacto={props.seleccionarContacto} />
 
                 <Chatitem 

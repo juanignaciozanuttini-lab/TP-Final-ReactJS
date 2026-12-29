@@ -25,7 +25,8 @@ function App() {
       <main className="chat-principal">
         <ChatWindow
           contactoSeleccionado={contactoSeleccionado}
-          coversaciones={conversaciones}
+          conversaciones={conversaciones}
+          setConversaciones={setConversaciones}
            />
       </main>
     </div>

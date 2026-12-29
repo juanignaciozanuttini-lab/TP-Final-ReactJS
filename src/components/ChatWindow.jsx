@@ -19,8 +19,8 @@ export default function ChatWindow(props) {
 
 
     const idContacto = props.contactoSeleccionado.id;
-    setConversaciones({
-      ...conversaciones,
+    props.setConversaciones({
+      ...props.conversaciones,
       [idContacto]: [
         ...(conversaciones[idContacto] || []),
         mensaje
