@@ -5,15 +5,17 @@ import "../styles/ChatWindow.css"
 
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
+  const mensaje = {
+    id: Date.now(),
+    texto: nuevoMensaje,
+    emisor: "Juan"
+  };
+
 
   function enviarMensaje() {
     if (nuevoMensaje.trim() === "") return;
 
-    const mensaje = {
-      id: Date.now(),
-      texto: nuevoMensaje,
-      emisor: "Juan"
-    };
+
 
     setMensajes([...mensajes, mensaje]);
     setNuevoMensaje("");
@@ -56,12 +58,11 @@ export default function ChatWindow(props) {
                   enviarMensaje();
                 }
               }} />
-
-              <button
+            <button
               className="chat-boton-enviar"
               onClick={enviarMensaje} >
-                Enviar
-              </button>
+              Enviar
+            </button>
           </div>
         </>)}
     </div>
