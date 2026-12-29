@@ -11,17 +11,17 @@ export default function ChatWindow(props) {
   function enviarMensaje() {
     if (nuevoMensaje.trim() === "") return;
 
-  const mensaje = {
-    id: Date.now(),
-    texto: nuevoMensaje,
-    emisor: "Juan"
-  };
+    const mensaje = {
+      id: Date.now(),
+      texto: nuevoMensaje,
+      emisor: "Juan"
+    };
 
 
     const idContacto = props.contactoSeleccionado.id;
     setConversaciones({
       ...conversaciones,
-      [idContacto]:[
+      [idContacto]: [
         ...(conversaciones[idContacto] || []),
         mensaje
       ]
@@ -29,17 +29,17 @@ export default function ChatWindow(props) {
     setNuevoMensaje("");
   }
   const [conversaciones, setConversaciones] = useState({
-    maria:[
-      {id:1, texto:"Hola, como estas?", emisor:"Maria"},
-      {id:2, texto:"Todo bienn", emisor:"Juan"}
+    maria: [
+      { id: 1, texto: "Hola, como estas?", emisor: "Maria" },
+      { id: 2, texto: "Todo bienn", emisor: "Juan" }
     ],
-     matias: [
-    { id: 3, texto: "Buenas, Todo bien?", emisor: "Matias" }
-  ],
-  juan: []
- 
-    
-   });
+    matias: [
+      { id: 3, texto: "Buenas, Todo bien?", emisor: "Matias" }
+    ],
+    juan: []
+
+
+  });
   return (
     <div className="chat-window-contenido">
       {!props.contactoSeleccionado ? (
@@ -54,7 +54,7 @@ export default function ChatWindow(props) {
           </div>
           <div
             className="chat-mensajes">
-            {(conversaciones[props.contactoSeleccionado.id]||[]).map((mensaje)  =>
+            {(conversaciones[props.contactoSeleccionado.id] || []).map((mensaje) =>
               <Message
                 key={mensaje.id}
                 mensajeWindow={mensaje.texto}
