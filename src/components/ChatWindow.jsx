@@ -5,6 +5,12 @@ import "../styles/ChatWindow.css"
 
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
+
+
+
+  function enviarMensaje() {
+    if (nuevoMensaje.trim() === "") return;
+
   const mensaje = {
     id: Date.now(),
     texto: nuevoMensaje,
@@ -12,20 +18,28 @@ export default function ChatWindow(props) {
   };
 
 
-  function enviarMensaje() {
-    if (nuevoMensaje.trim() === "") return;
-
-
-
-    setMensajes([...mensajes, mensaje]);
+    const idContacto = props.contactoSeleccionado.id;
+    setConversaciones({
+      ...conversaciones,
+      [idContacto]:[
+        ...(conversaciones[idContacto] || []),
+        mensaje
+      ]
+    });
     setNuevoMensaje("");
   }
-  const [mensajes, setMensajes] = useState([
-    { id: 1, texto: "Hola,¿Como estas?", emisor: "Maria" },
-    { id: 2, texto: "Todo bien!! ¿Vos?", emisor: "Juan" },
-    { id: 3, texto: "Todo bien por acá", emisor: "Martias" }
-
-  ])
+  const [conversaciones, setConversaciones] = useState({
+    maria:[
+      {id:1, texto:"Hola, como estas?", emisor:"Maria"},
+      {id:2, texto:"Todo bienn", emisor:"Juan"}
+    ],
+     matias: [
+    { id: 3, texto: "Buenas, Todo bien?", emisor: "Matias" }
+  ],
+  juan: []
+ 
+    
+   });
   return (
     <div className="chat-window-contenido">
       {!props.contactoSeleccionado ? (
