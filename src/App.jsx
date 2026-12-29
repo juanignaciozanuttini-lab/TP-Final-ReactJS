@@ -5,12 +5,12 @@ import ChatWindow from './components/ChatWindow.jsx'
 import useContactoSeleccionado from "./Hooks/useContactoSeleccionado.jsx"
 
 function App() {
-  const {contactoSeleccionado, setContactoSeleccionado} =
-  useContactoSeleccionado();
+  const { contactoSeleccionado, setContactoSeleccionado } =
+    useContactoSeleccionado();
 
-  const{conversaciones,setConversaciones}= useConversaciones();
+  const { conversaciones, setConversaciones } = useConversaciones();
 
-  const seleccionarContacto =(contacto) => {
+  const seleccionarContacto = (contacto) => {
     setContactoSeleccionado(contacto);
   };
 
@@ -18,11 +18,14 @@ function App() {
 
     <div className="app">
       <aside className="sidebar">
-        <SideBar seleccionarContacto={seleccionarContacto}  />
+        <SideBar seleccionarContacto={seleccionarContacto} 
+        />
       </aside>
       <main className="chat-principal">
         <ChatWindow
-        contactoSeleccionado={contactoSeleccionado} />
+          contactoSeleccionado={contactoSeleccionado}
+          coversaciones={conversaciones}
+           />
       </main>
     </div>
   )
