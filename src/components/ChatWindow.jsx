@@ -54,12 +54,12 @@ export default function ChatWindow(props) {
           </div>
           <div
             className="chat-mensajes">
-            {mensajes.map((mensaje =>
+            {(conversaciones[props.contactoSeleccionado.id]||[]).map((mensaje)  =>
               <Message
                 key={mensaje.id}
                 mensajeWindow={mensaje.texto}
                 emisor={mensaje.emisor} />
-            ))}
+            )}
           </div>
           <div className="chat-input-contenedor">
             <input type="text"
