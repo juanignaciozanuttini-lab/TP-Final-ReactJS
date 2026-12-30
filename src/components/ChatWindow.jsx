@@ -36,12 +36,29 @@ export default function ChatWindow(props) {
         mensaje
       ]
     });
+    const nombre = props.contactoSeleccionado.nombre;
     setNuevoMensaje("");
 
     const respuestaAleatoria = respuestas[
       Math.floor(Math.random()* respuestas.length)
     ];
-  }
+    setTimeout(() => {
+      const respuesta = {
+        id:Date.now(),
+        texto: respuestaAleatoria,
+        emisor: nombre
+      };
+      console.log("Emisor de respuesta:", props.contactoSeleccionado.nombre);
+
+      props.setConversaciones((conversacionesActuales)=> ({
+        ...conversacionesActuales,
+        [idContacto] : [
+          ...(conversacionesActuales[idContacto] || []),
+          respuesta
+        ]
+      }));
+    }, 1500);
+};
   return (
     <div className="chat-window-contenido">
       {!props.contactoSeleccionado ? (

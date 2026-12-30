@@ -21,14 +21,14 @@ export default function SideBar(props) {
                 <Chatitem 
                 id="matias"
                 avatar="avatar wsp REACTJS.avif"
-                nombre="Juan"
+                nombre="matias"
                 mensaje={props.conversaciones.matias.at(-1)?.texto || "No hay mensajes"}
                 seleccionarContacto={props.seleccionarContacto} />
 
                 <Chatitem 
                 id="maria"
                 avatar="avatar wsp REACTJS.avif"
-                nombre="Juan"
+                nombre="Maria"
                 mensaje={props.conversaciones.maria.at(-1)?.texto || "No hay mensajes"}
                 seleccionarContacto={props.seleccionarContacto} />                
         </div>
