@@ -3,7 +3,13 @@ import { useState } from 'react'
 export default function NuevoChat(props) {
     const [nombre, setNombre] = useState("");
 
+    function crearChat(event) {
+        event.preventDefault();
+        if (nombre.trim() === "") return;
 
+        props.crearContacto(nombre.trim());
+        setNombre("");
+    }
     return (
         <div className="nuevo-chat">
             <form>
