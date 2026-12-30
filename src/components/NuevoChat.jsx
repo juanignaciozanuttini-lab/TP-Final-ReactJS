@@ -1,6 +1,9 @@
 import { useState } from 'react'
 
 export default function NuevoChat() {
+    const [nombre, setNombre]= useState("");
+        
+    
     return (
         <div className="nuevo-chat">
             <form>
@@ -14,3 +17,4 @@ export default function NuevoChat() {
         </div>
     )
 }
+
