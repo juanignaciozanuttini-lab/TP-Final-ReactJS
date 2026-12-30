@@ -8,7 +8,7 @@ export default function SideBar(props) {
   return (
     <div className="sidebar-contenido">
         <input type="text" className="buscar-chat" placeholder='Search'/>
-        <button className="new-chat">+ Nuevo chat</button>
+        <NuevoChat crearContacto={props.crearContacto} />
         <h2 className="title-chats">Chats</h2>
         <div
         className="lista-chats">
