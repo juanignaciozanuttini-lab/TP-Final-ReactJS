@@ -8,7 +8,7 @@ function App() {
   const { contactoSeleccionado, setContactoSeleccionado } =
     useContactoSeleccionado();
 
-  const { conversaciones, setConversaciones } = useConversaciones();
+  const { conversaciones, setConversaciones, contactos, setContactos } = useConversaciones();
 
   const seleccionarContacto = (contacto) => {
     setContactoSeleccionado(contacto);
