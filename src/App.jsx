@@ -10,6 +10,20 @@ function App() {
 
   const { conversaciones, setConversaciones, contactos, setContactos } = useConversaciones();
 
+  function crearContacto(nombre) {
+    const nuevoContacto ={
+      id: crypto.randomUUID(),
+      nombre: nombre
+    };
+
+    setContactos([...contactos, nuevoContacto]);
+
+    setConversaciones({
+      ...conversaciones,
+      [nuevoContacto.id] : []
+    });
+  }
+
   const seleccionarContacto = (contacto) => {
     setContactoSeleccionado(contacto);
   };
