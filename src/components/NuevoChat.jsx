@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-export default function NuevoChat() {
+export default function NuevoChat(props) {
     const [nombre, setNombre] = useState("");
 
 
