@@ -35,6 +35,7 @@ function App() {
         <SideBar seleccionarContacto={seleccionarContacto}
         conversaciones={conversaciones}
         contactos ={contactos}
+        crearContacto={crearContacto}
         />
       </aside>
       <main className="chat-principal">
