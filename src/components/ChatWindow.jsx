@@ -6,7 +6,17 @@ import "../styles/ChatWindow.css"
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
 
+  const respuestas = [
+    "Hola, Como estas?",
+    "JAJAJAJA mall",
+    "Todo bien gracias a dios",
+    "Ustedes que hacen?",
+    "De unaa",
+    "Buen dale, despues hablamos",
+    "Nooo, mortall",
+    "Postaaa?"
 
+  ]
 
   function enviarMensaje() {
     if (nuevoMensaje.trim() === "") return;
@@ -27,6 +37,10 @@ export default function ChatWindow(props) {
       ]
     });
     setNuevoMensaje("");
+
+    const respuestaAleatoria = respuestas[
+      Math.floor(Math.random()* respuestas.length)
+    ];
   }
   return (
     <div className="chat-window-contenido">
