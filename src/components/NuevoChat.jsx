@@ -12,7 +12,8 @@ export default function NuevoChat(props) {
     }
     return (
         <div className="nuevo-chat">
-            <form>
+            <form
+            onSubmit={crearChat}>
                 <input type="text"
                     placeholder='Nombre del contacto'
                     value={nombre}
