@@ -11,26 +11,19 @@ export default function SideBar(props) {
         <h2 className="title-chats">Chats</h2>
         <div
         className="lista-chats">
-                <Chatitem 
-                id="juan"
-                avatar="avatar wsp REACTJS.avif"
-                nombre="Juan"
-                mensaje={props.conversaciones.juan.at(-1)?.texto || "No hay mensajes"}
-                seleccionarContacto={props.seleccionarContacto} />
-
-                <Chatitem 
-                id="matias"
-                avatar="avatar wsp REACTJS.avif"
-                nombre="matias"
-                mensaje={props.conversaciones.matias.at(-1)?.texto || "No hay mensajes"}
-                seleccionarContacto={props.seleccionarContacto} />
-
-                <Chatitem 
-                id="maria"
-                avatar="avatar wsp REACTJS.avif"
-                nombre="Maria"
-                mensaje={props.conversaciones.maria.at(-1)?.texto || "No hay mensajes"}
-                seleccionarContacto={props.seleccionarContacto} />                
+          {props.contactos.map((contacto)=> (
+              <Chatitem
+              key={contacto.id}
+              id={contacto.id}
+              avatar="avatar wsp REACTJS.avif"
+              nombre={contacto.nombre}
+              mensaje={
+                props.conversaciones[contacto.id]?.at(-1)?.texto ||
+                "No hay mensajes"
+              }
+              seleccionarContacto={props.seleccionarContacto} 
+              />
+              ))}
         </div>
     </div>
     )
