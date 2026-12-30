@@ -2,6 +2,7 @@
 import Chatitem from "./ChatitemA.jsx"
 import "../styles/sideBar.css"
 import Message from "./Message.jsx"
+import NuevoChat from "./NuevoChat.jsx"
 
 export default function SideBar(props) {
   return (
