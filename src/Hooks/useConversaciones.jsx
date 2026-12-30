@@ -19,5 +19,5 @@ const [contactos, setContactos] = useState ([
     {id:"maria", nombre:"Maria"}
 ])
 
-    return {conversaciones,setConversaciones};
+    return {conversaciones,setConversaciones, contactos, setContactos};
 }
