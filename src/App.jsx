@@ -29,7 +29,7 @@ function App() {
 
   return (
 
-    <div className="app">
+    <div className={`app ${contactoSeleccionado ? "chat-abierto" : "lista-abierta"}`}>
       <aside className="sidebar">
         <SideBar seleccionarContacto={seleccionarContacto}
         conversaciones={conversaciones}
