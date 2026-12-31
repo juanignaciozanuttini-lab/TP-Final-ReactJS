@@ -11,11 +11,10 @@ export default function SideBar(props) {
     contacto.nombre.toLowerCase().includes(busqueda.toLocaleLowerCase()));
   return (
     <div className="sidebar-contenido">
-      <input type="text"
-        className="buscar-chat"
-        placeholder='Search'
-        value={busqueda}
-        onChange={(e) => setBusqueda(e.target.value)} />
+      <BusquedaChats
+        busqueda={busqueda}
+        setBusqueda={setBusqueda}
+      />
       <NuevoChat crearContacto={props.crearContacto} />
       <h2 className="title-chats">Chats</h2>
       <ChatList
