@@ -4,6 +4,7 @@ import Message from "./Message"
 import "../styles/ChatWindow.css"
 import ChatMessages from './ChatMessages'
 import ChatInput from './ChatInput'
+import ChatHeader from './ChatHeader'
 
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
@@ -74,11 +75,8 @@ export default function ChatWindow(props) {
         </div>
       ) : (
         <>
-          <div className="chat-header">
-            <h1 className="nombre-contacto">
-              {props.contactoSeleccionado.nombre}
-            </h1>
-          </div>
+        <ChatHeader
+        contactoSeleccionado={props.contactoSeleccionado} />
 
           <ChatMessages
             conversaciones={props.conversaciones}
