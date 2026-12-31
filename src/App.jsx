@@ -42,6 +42,7 @@ function App() {
           contactoSeleccionado={contactoSeleccionado}
           conversaciones={conversaciones}
           setConversaciones={setConversaciones}
+          volverAContactos={() => setContactoSeleccionado(null)}
            />
       </main>
     </div>
