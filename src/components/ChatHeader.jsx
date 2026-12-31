@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default function ChatHeader() {
+export default function ChatHeader(props) {
     return (
         <div className="chat-header">
             <h1 className="nombre-contacto">
