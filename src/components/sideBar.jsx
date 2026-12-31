@@ -7,7 +7,7 @@ import NuevoChat from "./NuevoChat.jsx"
 export default function SideBar(props) {
   const [busqueda, setBusqueda] = useState("");
 
-  const contactosFilatrados = props.contactos.filter((contacto) =>
+  const contactosFiltrados = props.contactos.filter((contacto) =>
     contacto.nombre.toLowerCase().includes(busqueda.toLocaleLowerCase()));
   return (
     <div className="sidebar-contenido">
@@ -20,7 +20,7 @@ export default function SideBar(props) {
       <h2 className="title-chats">Chats</h2>
       <div
         className="lista-chats">
-        {props.contactos.map((contacto) => (
+        {contactosFiltrados.map((contacto) => (
           <Chatitem
             key={contacto.id}
             id={contacto.id}
