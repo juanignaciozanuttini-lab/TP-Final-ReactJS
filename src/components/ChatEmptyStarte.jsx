@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default function ChatEmptyStarte() {
+export default function ChatEmptyState() {
     return (
         <div className='sin-chat'>
             <h2 className="titulo-sin-chat">
@@ -10,7 +10,6 @@ export default function ChatEmptyStarte() {
             <p className='descripcion-sin-chat'>
                 Selecciona un contacto o crea uno nuevo
             </p>
-
         </div>
     )
 }
