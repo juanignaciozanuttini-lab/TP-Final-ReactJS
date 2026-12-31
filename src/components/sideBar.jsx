@@ -5,6 +5,7 @@ import Message from "./Message.jsx"
 import NuevoChat from "./NuevoChat.jsx"
 
 export default function SideBar(props) {
+  const [busqueda, setBusqueda] = useState("");
   return (
     <div className="sidebar-contenido">
         <input type="text" className="buscar-chat" placeholder='Search'/>
