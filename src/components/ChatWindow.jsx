@@ -72,15 +72,9 @@ export default function ChatWindow(props) {
           <div className="chat-header">
             <h1 className="nombre-contacto">{props.contactoSeleccionado.nombre} </h1>
           </div>
-          <div
-            className="chat-mensajes">
-            {(props.conversaciones[props.contactoSeleccionado.id] || []).map((mensaje) =>
-              <Message
-                key={mensaje.id}
-                mensajeWindow={mensaje.texto}
-                emisor={mensaje.emisor} />
-            )}
-          </div>
+        <ChatMessages
+        conversaciones={props.conversaciones}
+        contactoSeleccionado={props.contactoSeleccionado} />
           <div className="chat-input-contenedor">
             <input type="text"
               className="chat-input"
