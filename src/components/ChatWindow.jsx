@@ -24,7 +24,7 @@ export default function ChatWindow(props) {
     const mensaje = {
       id: Date.now(),
       texto: nuevoMensaje,
-      emisor: "Juan"
+      emisor: "Yo"
     };
 
 
