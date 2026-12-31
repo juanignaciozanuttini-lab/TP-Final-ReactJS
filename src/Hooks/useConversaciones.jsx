@@ -27,9 +27,9 @@ export default function useConversaciones() {
             return JSON.parse(contactosGuardados);
     }
     return [
-        {id:"juan", nombre: "Juan"},
-        {id:"matias", nombre: "Matias"},
-        {id:"maria", nombre: "Maria"}
+        {id:"juan", nombre: "Juan", estado:"En línea"},
+        {id:"matias", nombre: "Matias", estado:"Desconectado"},
+        {id:"maria", nombre: "Maria", estado:"En línea"}
     ];
 });
 
