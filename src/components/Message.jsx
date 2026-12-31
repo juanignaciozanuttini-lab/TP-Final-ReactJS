@@ -1,5 +1,6 @@
 import React from 'react'
 import "../styles/Message.css"
+import "../bonus/animaciones.css"
 
 export default function Message(props) {
   return (
