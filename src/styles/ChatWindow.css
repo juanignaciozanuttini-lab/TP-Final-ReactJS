@@ -94,6 +94,9 @@
     cursor: pointer;
     flex-shrink: 0;
 }
+.boton-volver {
+    display: none;
+}
 
 @media (max-width: 600px) {
     .app {
@@ -118,5 +121,17 @@
         width: 100%;
         height: 100vh;
     }
+    .boton-volver {
+    display: none;
+}
+.boton-volver {
+    display: block;
+    margin-left: auto;
+    border: none;
+    background: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
 }
 
