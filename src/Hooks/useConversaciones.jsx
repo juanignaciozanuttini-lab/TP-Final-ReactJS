@@ -24,7 +24,10 @@ export default function useConversaciones() {
         const contactosGuardados = localStorage.getItem("contactos");
 
         if(contactosGuardados){
-            return JSON.parse(contactosGuardados);
+            return JSON.parse(contactosGuardados).map((contactos) => ({
+                ...contactos,
+                estado: contactos.estado || "Desconectado"
+            }))
     }
     return [
         {id:"juan", nombre: "Juan", estado:"En línea"},

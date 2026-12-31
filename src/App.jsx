@@ -12,7 +12,8 @@ function App() {
   function crearContacto(nombre) {
     const nuevoContacto ={
       id: crypto.randomUUID(),
-      nombre: nombre
+      nombre: nombre,
+      estado: "Desconectado"
     };
 
     setContactos([...contactos, nuevoContacto]);
