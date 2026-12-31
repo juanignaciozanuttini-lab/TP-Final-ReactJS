@@ -13,3 +13,12 @@
     box-sizing: border-box;
     outline: none;
 }
+
+.nuevo-chat button{
+    padding: 10px;
+    background-color: #333;
+    color:white;
+    border: none;
+    border-radius:6px ;
+    cursor: pointer;
+}
