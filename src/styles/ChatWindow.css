@@ -95,4 +95,28 @@
     flex-shrink: 0;
 }
 
+@media (max-width: 600px) {
+    .app {
+        height: 100vh;
+    }
+
+    .app.lista-abierta .sidebar {
+        display: flex;
+        width: 100%;
+    }
+
+    .app.lista-abierta .chat-principal {
+        display: none;
+    }
+
+    .app.chat-abierto .sidebar {
+        display: none;
+    }
+
+    .app.chat-abierto .chat-principal {
+        display: flex;
+        width: 100%;
+        height: 100vh;
+    }
+}
 
