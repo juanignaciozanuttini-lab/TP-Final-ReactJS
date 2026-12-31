@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import useConversaciones from "./Hooks/useConversaciones.jsx"
 import SideBar from './components/sideBar.jsx'
 import ChatWindow from './components/ChatWindow.jsx'
@@ -50,3 +49,4 @@ function App() {
 }
 
 export default App
+
