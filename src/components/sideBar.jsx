@@ -2,6 +2,7 @@ import { useState } from "react"
 import "../styles/sideBar.css"
 import NuevoChat from "./NuevoChat.jsx"
 import ChatList from "./ChatList.jsx"
+import BusquedaChats from "../bonus/busquedaChats.jsx"
 
 export default function SideBar(props) {
   const [busqueda, setBusqueda] = useState("");
