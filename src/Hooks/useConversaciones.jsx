@@ -26,7 +26,7 @@ export default function useConversaciones() {
         if(contactosGuardados){
             return JSON.parse(contactosGuardados).map((contactos) => ({
                 ...contactos,
-                estado: contactos.estado || "Desconectado"
+                estado: Math.random() < 0.5 ? "En linea" : "Desconectado"
             }))
     }
     return [
