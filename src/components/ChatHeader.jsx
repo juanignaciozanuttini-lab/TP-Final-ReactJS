@@ -6,6 +6,12 @@ export default function ChatHeader(props) {
             <h1 className="nombre-contacto">
                 {props.contactoSeleccionado.nombre}
             </h1>
+
+            <button
+            className="boton-volver"
+            onClick={props.volverAContactos}>
+                 Volver
+            </button>
         </div>
     )
 }
