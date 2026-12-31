@@ -69,7 +69,8 @@ export default function ChatWindow(props) {
       ) : (
         <>
         <ChatHeader
-        contactoSeleccionado={props.contactoSeleccionado} />
+        contactoSeleccionado={props.contactoSeleccionado}
+        volverAContactos={props.volverAContactos} />
 
           <ChatMessages
             conversaciones={props.conversaciones}
