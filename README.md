@@ -1,16 +1,47 @@
-# React + Vite
+APLICACION DE CHAT
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicacion web de chat desarrollada con ReactJS como trabajo Final Integrador.
 
-Currently, two official plugins are available:
+El proyecto permite crear contactos, seleccionar conversaciones y enviar mensajes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+FUNCIONALIDADES
 
-## React Compiler
+#Gestion de contactos: creación dinamica de nuevos contactos.
+#Estados de conección: asignación aleatoria de estados en línea o desconectado.
+#Conversaciones independientes: cada contacto tiene su propio historial de mensajes.
+#Envio de mensajes: posibilidad de escribir y enviar mensajes.
+#Respuestas automaticas: los mensajes recibidos se generan automaticamente.
+#Buscador de contactos: filtrado de chats por nombre.
+#Diseño responsive: adaptación de la interfaz a computadoras, tables y celulares.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tecnologias Utilizadas
+#ReactJs
+#JavaScript
+#HTML
+#CSS
+#Vite
+#locaStorage
 
-## Expanding the ESLint configuration
+Instalación y ejecución
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Para ejecutar el proyecto localmente, seguí estos pasos.
+
+1. Clonar el repositorio:
+git clone https://github.com/juanignaciozanuttini-lab/TP-Final-ReactJS.git
+2. Ingresar a la carpeta del proyecto:
+cd TP-Final-ReactJS
+3. Instalar las dependencias:
+npm install
+4. Abrir el navegador de desarrollo
+npm run dev
+5. Abrir en el navegador la dirrecion que indique la terminal (localhost:5173)
+
+Persistencia de datos
+
+La aplicación utiliza localStorage para guardar los contactos y las conversaciones en el navegador, permitiendo conservar la información entre recargas de la página.
+
+ Autor
+
+Juan Ignacio Zanuttini
+
+Desarrollado como Trabajo Final Integrador del curso de ReactJS de UTN.
