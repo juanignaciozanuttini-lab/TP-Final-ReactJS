@@ -15,6 +15,7 @@ export default function ChatList(props) {
               "No hay mensajes"
             }
             seleccionarContacto={props.seleccionarContacto}
+            estado={contacto.estado}
           />
         ))}
     </div>
