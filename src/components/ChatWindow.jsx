@@ -2,6 +2,7 @@ import React from 'react'
 import { useState } from 'react'
 import Message from "./Message"
 import "../styles/ChatWindow.css"
+import ChatMessages from './ChatMessages'
 
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
