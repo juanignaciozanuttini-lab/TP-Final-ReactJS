@@ -20,11 +20,18 @@ export default function useConversaciones() {
         };
     });
 
-    const [contactos, setContactos] = useState([
-        { id: "juan", nombre: "Juan" },
-        { id: "matias", nombre: "Matias" },
-        { id: "maria", nombre: "Maria" }
-    ]);
+    const [contactos, setContactos] = useState (() => {
+        const contactosGuardados = localStorage.getItem("contactos");
+
+        if(contactosGuardados){
+            return JSON.parse(contactosGuardados);
+    }
+    return [
+        {id:"juan", nombre: "Juan"},
+        {id:"matias", nombre: "Matias"},
+        {id:"maria", nombre: "Maria"}
+    ];
+});
 
     useEffect(() =>{
         localStorage.setItem("conversaciones", JSON.stringify(conversaciones));
