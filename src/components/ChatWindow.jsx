@@ -5,6 +5,7 @@ import "../styles/ChatWindow.css"
 import ChatMessages from './ChatMessages'
 import ChatInput from './ChatInput'
 import ChatHeader from './ChatHeader'
+import ChatEmptyState from './ChatEmptyStarte'
 
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
@@ -65,14 +66,7 @@ export default function ChatWindow(props) {
   return (
     <div className="chat-window-contenido">
       {!props.contactoSeleccionado ? (
-        <div className="sin-chat">
-          <h2 className="titulo-sin-chat">
-            No hay ningún chat seleccionado
-          </h2>
-          <p className="descripcion-sin-chat">
-            Selecciona un contacto o crea uno nuevo
-          </p>
-        </div>
+        <ChatEmptyState/>
       ) : (
         <>
         <ChatHeader
@@ -90,6 +84,6 @@ export default function ChatWindow(props) {
           />
         </>
       )}
-    </div>
+      </div>
   )
 }
