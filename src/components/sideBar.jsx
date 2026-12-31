@@ -3,6 +3,7 @@ import Chatitem from "./ChatitemA.jsx"
 import "../styles/sideBar.css"
 import Message from "./Message.jsx"
 import NuevoChat from "./NuevoChat.jsx"
+import ChatList from "./ChatList.jsx"
 
 export default function SideBar(props) {
   const [busqueda, setBusqueda] = useState("");
