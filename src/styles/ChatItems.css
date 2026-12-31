@@ -27,3 +27,24 @@
     margin-top:5px;
 }
 
+
+@media (max-width: 600px) {
+    .lista-de-chats {
+        padding: 8px;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 40px;
+        margin-right: 12px;
+        flex-shrink: 0;
+    }
+
+    .nombre {
+        font-size: 18px;
+    }
+
+    .mensaje {
+        font-size: 14px;
+    }
+}

@@ -27,3 +27,15 @@
     color: rgb(40,40,40);
 }
 
+@media (max-width: 600px) {
+    .mensaje-window {
+        max-width: 85%;
+        padding: 8px 12px;
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .mensaje-contenedor {
+        padding: 0 5px;
+    }
+}

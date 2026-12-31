@@ -4,7 +4,7 @@ import "../styles/ChatWindow.css"
 import ChatMessages from './ChatMessages'
 import ChatInput from './ChatInput'
 import ChatHeader from './ChatHeader'
-import ChatEmptyState from './ChatEmptyStarte'
+import ChatEmptyState from './ChatEmptyState.jsx'
 
 export default function ChatWindow(props) {
   const [nuevoMensaje, setNuevoMensaje] = useState("");
