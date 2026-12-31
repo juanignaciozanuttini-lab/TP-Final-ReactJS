@@ -8,7 +8,11 @@ export default function SideBar(props) {
   const [busqueda, setBusqueda] = useState("");
   return (
     <div className="sidebar-contenido">
-        <input type="text" className="buscar-chat" placeholder='Search'/>
+        <input type="text"
+        className="buscar-chat" 
+        placeholder='Search'
+        value={busqueda}
+        onChange={(e) => setBusqueda(e.target.value)}/>
         <NuevoChat crearContacto={props.crearContacto} />
         <h2 className="title-chats">Chats</h2>
         <div
