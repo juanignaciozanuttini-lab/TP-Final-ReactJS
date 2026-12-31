@@ -51,3 +51,25 @@
     box-sizing: border-box;
     gap: 8px;
 }
+
+
+@media (max-width: 768px) {
+    .sidebar-contenido {
+        width: 250px;
+    }
+
+    .title-chats {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar-contenido {
+        width: 100%;
+        border-right: none;
+    }
+
+    .title-chats {
+        font-size: 24px;
+    }
+}
