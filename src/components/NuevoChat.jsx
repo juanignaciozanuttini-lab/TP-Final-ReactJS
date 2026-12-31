@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import "../styles/NuevoChat.css"
 
 export default function NuevoChat(props) {
     const [nombre, setNombre] = useState("");
