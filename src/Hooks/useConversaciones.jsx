@@ -26,6 +26,11 @@ export default function useConversaciones() {
         { id: "maria", nombre: "Maria" }
     ]);
 
+    useEffect(() =>{
+        localStorage.setItem("conversaciones", JSON.stringify(conversaciones));
+        [conversaciones]
+    });
+
     return {
         conversaciones,
         setConversaciones,
