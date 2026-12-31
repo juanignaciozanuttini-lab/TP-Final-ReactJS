@@ -38,6 +38,10 @@ export default function useConversaciones() {
         [conversaciones]
     });
 
+    useEffect (() => {
+        localStorage.setItem("contactos", JSON.stringify(contactos));
+    }, [contactos]);
+
     return {
         conversaciones,
         setConversaciones,
